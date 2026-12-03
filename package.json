@@ -22,6 +22,6 @@
     "prettier": "^3.10.1",
     "vite": "^8.3.8",
     "tsrs": "7.1.0-beta.tsrs6",
-    "oxlint": "1.95.0"
+    "oxlint": "1.96.0"
   }
 }
